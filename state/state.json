@@ -1,5 +1,7 @@
 {
-  "seen_vods": {},
+  "seen_vods": {
+    "U6lTHuShLhw": "2026-12-18"
+  },
   "vod_failures": {
     "izXcd-bU72k": 1,
     "ipZCIW7DNJo": 1,
@@ -7,7 +9,7 @@
     "_WFaBiC8JkI": 1,
     "xTBW50s9SxM": 1,
     "8-IVqbjJiKY": 1,
-    "U6lTHuShLhw": 2
+    "U6lTHuShLhw": 3
   },
   "clips": []
 }
